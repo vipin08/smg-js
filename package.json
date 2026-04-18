@@ -1,0 +1,23 @@
+{
+    "name":  "smg-js",
+    "version":  "1.0.0",
+    "description":  "An npm package to make work easy",
+    "keywords":  [
+                     "npm"
+                 ],
+    "homepage":  "https://github.com/vipin08/smg-js#readme",
+    "bugs":  {
+                 "url":  "https://github.com/vipin08/smg-js/issues"
+             },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/vipin08/smg-js.git"
+                   },
+    "license":  "Apache-2.0",
+    "author":  "robin",
+    "type":  "commonjs",
+    "main":  "index.js",
+    "scripts":  {
+                    "test":  "npm run test"
+                }
+}
